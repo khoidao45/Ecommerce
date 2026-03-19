@@ -1,0 +1,130 @@
+[
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-36:/layout_item_seller_product.xml.flat",
+        "source": "com.example.myapplication.app-main-38:/layout/item_seller_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\layout_activity_cart.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\layout\\activity_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\layout_activity_seller.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\layout\\activity_seller.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-36:/layout_activity_seller.xml.flat",
+        "source": "com.example.myapplication.app-main-38:/layout/activity_seller.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\layout_activity_payos_webview.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\layout\\activity_payos_webview.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\layout_item_history.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\layout\\item_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\layout_item_seller_product.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\layout\\item_seller_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\layout_activity_history.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\layout\\activity_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "com.example.myapplication.app-debug-36:/layout_dialog_update_product.xml.flat",
+        "source": "com.example.myapplication.app-main-38:/layout/dialog_update_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-debug-36:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\MINH KHOI\\.gradle\\daemon\\8.13\\com.example.myapplication.app-main-38:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    }
+]

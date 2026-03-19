@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Ecommerce Mobile</string>
+    <string name="base_url">http://10.0.2.2:5134/</string>
+</resources>
